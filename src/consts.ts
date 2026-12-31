@@ -1,5 +1,5 @@
-export const SITE_TITLE = "トラマトのホームページ";
-export const SITE_DESCRIPTION = '日常と技術の、ごちゃまぜ記録';
+export const SITE_TITLE = "Sudar Blogger";
+export const SITE_DESCRIPTION = 'Hanyalah Catatan Kecil Seorang Blogger';
 
 export const TW_DAILY_URL = "https://twitter.com/ToraMutton";
 export const GITHUB_URL = "https://github.com/ToraMutton";
