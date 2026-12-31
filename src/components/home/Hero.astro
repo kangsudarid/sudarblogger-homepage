@@ -45,7 +45,7 @@ const dayTicks = Array.from({ length: 25 }, (_, h) => ({ h, major: h % 6 === 0 }
         <div class="hero-tri hero-tri-b" aria-hidden="true"></div>
 
         <!-- 背後の 3D をドラッグできるよう、タイトルはポインター操作を素通しする -->
-        <h1 class="hero-title">Sudar Blogger</h1>
+        <h1 class="hero-title">Sudar</h1>
 
         <!-- 時計: 日本時間。装飾なので読み上げない。ポインターも素通し(背後の 3D をドラッグできるように) -->
         <div class="clock hero-fade" data-clock aria-hidden="true">
@@ -53,7 +53,7 @@ const dayTicks = Array.from({ length: 25 }, (_, h) => ({ h, major: h % 6 === 0 }
                 <span class="clock-time">
                     <span data-clock-h>--</span><span class="clock-colon">:</span><span data-clock-m>--</span><span class="clock-sec"><span class="clock-colon">:</span><span data-clock-s>--</span></span>
                 </span>
-                <span class="clock-zone">JST</span>
+                <span class="clock-zone">WIB</span>
                 <span class="clock-date" data-clock-date></span>
             </div>
             <div class="day">
@@ -132,7 +132,7 @@ const dayTicks = Array.from({ length: 25 }, (_, h) => ({ h, major: h % 6 === 0 }
     // 時刻の文字・日付・「一日のどこまで進んだか」(0〜1)を、Intl で日本時間として取り出す。
     // 端末のタイムゾーンに関係なく、いつも JST を出す(閲覧者が海外でも「トラマトの今」が分かる)。
     const jst = new Intl.DateTimeFormat("en-GB", {
-        timeZone: "Asia/Tokyo",
+        timeZone: "Asia/Jakarta",
         hourCycle: "h23",
         hour: "2-digit",
         minute: "2-digit",
